@@ -46,3 +46,7 @@ ordering assumptions, and observability. Messaging reviewed only for
 | messaging tests, Testcontainers brokers, duplicate/poison tests, contract tests | `testing/messaging-testing.md` |
 | retention, compaction, replaying messages, DLQ expiry, topic lifecycle | `operations/broker-retention-and-replay.md` |
 | delayed messages, scheduled delivery, saga timeouts, visibility delays | `scheduling/delayed-and-scheduled-delivery.md` |
+| Kafka consumer groups, rebalancing, offset commits, idempotent producer, transactions | `brokers/kafka-consumers-and-producers.md` |
+| RabbitMQ publisher confirms, quorum queues, consumer acks, delivery limits | `brokers/rabbitmq-confirms-and-quorum-queues.md` |
+| Azure Service Bus sessions, peek-lock settlements, defer, lock renewal | `brokers/azure-service-bus-sessions.md` |
+| transport-specific DLQ behaviour, replay per broker, poison quarantine | `reliability/transport-specific-dead-lettering.md` |

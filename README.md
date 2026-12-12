@@ -51,6 +51,8 @@ it stops applying, and the checks to run before merging.
 | `testing/` | Broker integration tests, duplicate/poison/schema cases |
 | `operations/` | Retention/compaction, erasure in logs, rehearsed replay |
 | `scheduling/` | Delayed/scheduled delivery semantics and cancellation |
+| `brokers/` | Kafka groups/rebalancing/idempotent producers, RabbitMQ confirms/quorum queues, Service Bus sessions/settlements |
+| `reliability/` (transport DLQ) | Per-transport dead-letter mechanics and replay paths (see reliability category) |
 
 ## Stance
 
