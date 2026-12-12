@@ -1,0 +1,26 @@
+{
+  "name": "dotnet-messaging",
+  "version": "0.1.0",
+  "description": "Messaging done properly in .NET systems: broker selection (queues, topics, streams), message contracts and schema-registry compatibility, at-least-once delivery with idempotent handlers, retries/DLQ/poison handling, transactional outbox relay, consumer scaling and backpressure, partitioning and ordering, sagas and process managers, MassTransit patterns, broker security, messaging observability, testing, retention/replay operations, and delayed delivery.",
+  "tags": [
+    "dotnet",
+    "csharp",
+    "messaging",
+    "dotnet-messaging",
+    "rabbitmq",
+    "kafka",
+    "service-bus",
+    "nats",
+    "masstransit",
+    "outbox",
+    "idempotency",
+    "dead-letter",
+    "sagas",
+    "ordering",
+    "schema-registry",
+    "protobuf",
+    "avro",
+    "at-least-once"
+  ],
+  "entrypoint": "SKILL.md"
+}
